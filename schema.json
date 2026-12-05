@@ -1,0 +1,22 @@
+{
+ "schema_version": 3,
+ "stand": "05.12.2026, 10:30 Uhr",
+ "daten": "index.html, <script id=\"daten\" data-z=\"gzip\">: base64(gzip(JSON))",
+ "aenderungen": [
+  {
+   "version": 1,
+   "datum": "2026-10-28",
+   "text": "Erste Fassung: assets[].c = Schlusskurse (ca. 280 Tage), assets[].od = Tagesabstände."
+  },
+  {
+   "version": 2,
+   "datum": "2026-11-28",
+   "text": "assets[].c entfällt, wenn verlustfrei möglich: assets[].cd = Ganzzahl-Differenzen, assets[].ce = Zehnerpotenz (Kurs_i = Summe(cd[0..i]) / 10^ce). A.korrelation.k30/k90 → k30t/k90t (untere Dreiecke, Hundertstel). trendHist nur noch 2 Werte. Seit 29.11.: übrige Kommazahlen auf 4 Nachkommastellen."
+  },
+  {
+   "version": 3,
+   "datum": "2026-12-05",
+   "text": "Neu: schema_version, schema_aenderungen; GN (Gesamtbild-Note/Rangliste), SR (Signal-Ruhe/Trefferquoten je Signal), MR (Makro-Risiko: VIX-Kurve, Kreditaufschlag, Zinskurve, Marktbreite), SI (FINRA Short Volume/Short Interest), PT (Prognose-Tracking), SPB (Sparplan-Beispielrechnung). Alarme: Feld weitere (zusammengefasste Alarme desselben Werts). Bitpanda: assets[].bitpanda = kaufbares Wertpapier-Kürzel, assets[].bitpanda_alt = alte Legacy-Listung (nur Verkauf). BP.fx_eur wieder ungerundet. Bestehende Felder unverändert. Neu außerdem: BK (Bitpanda-Kaufbarkeit je ETF/ETC), GN.werte[].atr (Tagesschwankung %), BP.preise[].legacy_preis/symbol_legacy. App-Code steht seit v3 ebenfalls gzip+base64 in <script id=\"appsrc\" data-z=\"gzip\">."
+  }
+ ]
+}
