@@ -1,5 +1,5 @@
 {
- "schema_version": 4,
+ "schema_version": 5,
  "stand": "06.12.2026, 07:20 Uhr",
  "daten": "index.html, <script id=\"daten\" data-z=\"gzip\">: base64(gzip(JSON))",
  "aenderungen": [
@@ -22,6 +22,11 @@
    "version": 4,
    "datum": "2026-12-06",
    "text": "Neu (nur Hinweis, nicht in Ampel/Note): BUF (Buffett-Indikator: aktuell, einordnung, satz, offiziell, vergleich, historie [Quartalsende, % des BIP], methode, test), QL (Qualität im Buffett-Stil: werte[] mit t, n, g, note 0–10 oder null = keine Daten, klasse, text, quelle, bis, kennz{roe, de, marge, marge_schnitt, marge_cv, verlustjahre, wachstum}), FL.gi.brk (Berkshire Cash + T-Bills und Rückkäufe je Quartal, Mrd. $). Bestehende Felder unverändert."
+  },
+  {
+   "version": 5,
+   "datum": "2026-12-06",
+   "text": "Neu (nur Hinweis, nicht in Ampel/Note): GN.treffer (Rückblick der Gesamtnote nach 20 und 60 Tagen: gesamtnote{20,60}{abstand_brutto, abstand_netto, ic, treffer_top, treffer_top_netto, treffer_flop, n, jahre, jahre_ic_pos, jahre_abstand_pos}; liste{attraktiv,klar}{20,60,120}{n, treffer, treffer_netto, rendite_netto, jahre, jahre_ueber_50}; stand, daten_bis, methode, klar_anteil_liste_pct), GN.klar (Liste {t, n} der „klaren Fälle“), GN.werte[].klar (true = klarer Fall: Wert steht auf der Liste attraktiv und Trend, Momentum und Signal-Konsens zeigen gleich) und GN.werte[].rs63 (relative Stärke 3 Monate, Pp). Bestehende Felder unverändert."
   }
  ]
 }
