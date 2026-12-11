@@ -1,5 +1,5 @@
 {
- "schema_version": 5,
+ "schema_version": 6,
  "stand": "11.12.2026, 07:18 Uhr",
  "daten": "index.html, <script id=\"daten\" data-z=\"gzip\">: base64(gzip(JSON))",
  "aenderungen": [
@@ -27,6 +27,11 @@
    "version": 5,
    "datum": "2026-12-06",
    "text": "Neu (nur Hinweis, nicht in Ampel/Note): GN.treffer (Rückblick der Gesamtnote nach 20 und 60 Tagen: gesamtnote{20,60}{abstand_brutto, abstand_netto, ic, treffer_top, treffer_top_netto, treffer_flop, n, jahre, jahre_ic_pos, jahre_abstand_pos}; liste{attraktiv,klar}{20,60,120}{n, treffer, treffer_netto, rendite_netto, jahre, jahre_ueber_50}; stand, daten_bis, methode, klar_anteil_liste_pct), GN.klar (Liste {t, n} der „klaren Fälle“), GN.werte[].klar (true = klarer Fall: Wert steht auf der Liste attraktiv und Trend, Momentum und Signal-Konsens zeigen gleich) und GN.werte[].rs63 (relative Stärke 3 Monate, Pp). Bestehende Felder unverändert."
+  },
+  {
+   "version": 6,
+   "datum": "2026-12-11",
+   "text": "Neu (nur Anzeige/Hinweis, nicht in Ampel/Note): SR.attraktiv[]/SR.unattraktiv[].seit (Datum des ersten Laufs der aktuellen Serie, gleiche Zählung wie tage) und .seit_min (true = Serie reicht bis zum Beginn der Historie, also mindestens so lange); SR.stabil[] = Werte seit mind. SR.tage Läufen „attraktiv“ {t, name, tage, seit, seit_min, score, note (Gesamtnote 0–100), klasse, klasse_treffer{20,60}{n, plus_netto, vs_spx_netto, rendite_netto}, komp}, sortiert nach note; GN.treffer.klassen{attraktiv{20,60}{Klasse}{n, plus_netto, vs_spx_netto, rendite_netto}, unattraktiv{20,60}{Klasse}{n, schlechter_spx, minus, rendite}} und GN.treffer.klassen_methode (bestätigte Listen, nach Bitpanda-Kosten). Bestehende Felder unverändert."
   }
  ]
 }
