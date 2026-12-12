@@ -1,0 +1,37 @@
+{
+ "schema_version": 6,
+ "stand": "12.12.2026, 10:00 Uhr",
+ "daten": "index.html, <script id=\"daten\" data-z=\"gzip\">: base64(gzip(JSON))",
+ "aenderungen": [
+  {
+   "version": 1,
+   "datum": "2026-10-28",
+   "text": "Erste Fassung: assets[].c = Schlusskurse (ca. 280 Tage), assets[].od = Tagesabstände."
+  },
+  {
+   "version": 2,
+   "datum": "2026-11-28",
+   "text": "assets[].c entfällt, wenn verlustfrei möglich: assets[].cd = Ganzzahl-Differenzen, assets[].ce = Zehnerpotenz (Kurs_i = Summe(cd[0..i]) / 10^ce). A.korrelation.k30/k90 → k30t/k90t (untere Dreiecke, Hundertstel). trendHist nur noch 2 Werte. Seit 29.11.: übrige Kommazahlen auf 4 Nachkommastellen."
+  },
+  {
+   "version": 3,
+   "datum": "2026-12-05",
+   "text": "Neu: schema_version, schema_aenderungen; GN (Gesamtbild-Note/Rangliste), SR (Signal-Ruhe/Trefferquoten je Signal), MR (Makro-Risiko: VIX-Kurve, Kreditaufschlag, Zinskurve, Marktbreite), SI (FINRA Short Volume/Short Interest), PT (Prognose-Tracking), SPB (Sparplan-Beispielrechnung). Alarme: Feld weitere (zusammengefasste Alarme desselben Werts). Bitpanda: assets[].bitpanda = kaufbares Wertpapier-Kürzel, assets[].bitpanda_alt = alte Legacy-Listung (nur Verkauf). BP.fx_eur wieder ungerundet. Bestehende Felder unverändert. Neu außerdem: BK (Bitpanda-Kaufbarkeit je ETF/ETC), GN.werte[].atr (Tagesschwankung %), BP.preise[].legacy_preis/symbol_legacy. App-Code steht seit v3 ebenfalls gzip+base64 in <script id=\"appsrc\" data-z=\"gzip\">."
+  },
+  {
+   "version": 4,
+   "datum": "2026-12-06",
+   "text": "Neu (nur Hinweis, nicht in Ampel/Note): BUF (Buffett-Indikator: aktuell, einordnung, satz, offiziell, vergleich, historie [Quartalsende, % des BIP], methode, test), QL (Qualität im Buffett-Stil: werte[] mit t, n, g, note 0–10 oder null = keine Daten, klasse, text, quelle, bis, kennz{roe, de, marge, marge_schnitt, marge_cv, verlustjahre, wachstum}), FL.gi.brk (Berkshire Cash + T-Bills und Rückkäufe je Quartal, Mrd. $). Bestehende Felder unverändert."
+  },
+  {
+   "version": 5,
+   "datum": "2026-12-06",
+   "text": "Neu (nur Hinweis, nicht in Ampel/Note): GN.treffer (Rückblick der Gesamtnote nach 20 und 60 Tagen: gesamtnote{20,60}{abstand_brutto, abstand_netto, ic, treffer_top, treffer_top_netto, treffer_flop, n, jahre, jahre_ic_pos, jahre_abstand_pos}; liste{attraktiv,klar}{20,60,120}{n, treffer, treffer_netto, rendite_netto, jahre, jahre_ueber_50}; stand, daten_bis, methode, klar_anteil_liste_pct), GN.klar (Liste {t, n} der „klaren Fälle“), GN.werte[].klar (true = klarer Fall: Wert steht auf der Liste attraktiv und Trend, Momentum und Signal-Konsens zeigen gleich) und GN.werte[].rs63 (relative Stärke 3 Monate, Pp). Bestehende Felder unverändert."
+  },
+  {
+   "version": 6,
+   "datum": "2026-12-11",
+   "text": "Neu (nur Anzeige/Hinweis, nicht in Ampel/Note): SR.attraktiv[]/SR.unattraktiv[].seit (Datum des ersten Laufs der aktuellen Serie, gleiche Zählung wie tage) und .seit_min (true = Serie reicht bis zum Beginn der Historie, also mindestens so lange); SR.stabil[] = Werte seit mind. SR.tage Läufen „attraktiv“ {t, name, tage, seit, seit_min, score, note (Gesamtnote 0–100), klasse, klasse_treffer{20,60}{n, plus_netto, vs_spx_netto, rendite_netto}, komp}, sortiert nach note; GN.treffer.klassen{attraktiv{20,60}{Klasse}{n, plus_netto, vs_spx_netto, rendite_netto}, unattraktiv{20,60}{Klasse}{n, schlechter_spx, minus, rendite}} und GN.treffer.klassen_methode (bestätigte Listen, nach Bitpanda-Kosten). Bestehende Felder unverändert."
+  }
+ ]
+}

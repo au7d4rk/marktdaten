@@ -1,5 +1,5 @@
 {
- "schema_version": 6,
+ "schema_version": 7,
  "stand": "12.12.2026, 10:00 Uhr",
  "daten": "index.html, <script id=\"daten\" data-z=\"gzip\">: base64(gzip(JSON))",
  "aenderungen": [
@@ -32,6 +32,11 @@
    "version": 6,
    "datum": "2026-12-11",
    "text": "Neu (nur Anzeige/Hinweis, nicht in Ampel/Note): SR.attraktiv[]/SR.unattraktiv[].seit (Datum des ersten Laufs der aktuellen Serie, gleiche Zählung wie tage) und .seit_min (true = Serie reicht bis zum Beginn der Historie, also mindestens so lange); SR.stabil[] = Werte seit mind. SR.tage Läufen „attraktiv“ {t, name, tage, seit, seit_min, score, note (Gesamtnote 0–100), klasse, klasse_treffer{20,60}{n, plus_netto, vs_spx_netto, rendite_netto}, komp}, sortiert nach note; GN.treffer.klassen{attraktiv{20,60}{Klasse}{n, plus_netto, vs_spx_netto, rendite_netto}, unattraktiv{20,60}{Klasse}{n, schlechter_spx, minus, rendite}} und GN.treffer.klassen_methode (bestätigte Listen, nach Bitpanda-Kosten). Bestehende Felder unverändert."
+  },
+  {
+   "version": 7,
+   "datum": "2026-12-12",
+   "text": "Neu: GN.modell {variante, stand, erklaerung, phase_gewichte, namen, test{vorher, nachher}{20,60}{ic, abstand_brutto, abstand_netto, median_netto, gekappt_netto, ic_t_nw}, test.jahre, test.je_phase}. GN.gewichte enthält jetzt die Gewichte der aktuellen Marktphase inkl. k_mom, k_vol, k_kons; GN.werte[].b entsprechend. Bestehende Felder unverändert."
   }
  ]
 }
